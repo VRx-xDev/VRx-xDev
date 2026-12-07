@@ -12,9 +12,9 @@
 
 <p align="center">
   <a href="https://www.instagram.com/vitor_.rl056">
-    <img src="https://img.shields.io/badge/Instagram-%40vitor__.rl056-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/static/v1?label=Instagram&message=@vitor_.rl056&color=E4405F&style=for-the-badge" alt="Instagram" />
   </a>
-  <img src="https://img.shields.io/badge/LinkedIn-coming%20soon-555555?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn coming soon" />
+  <img src="https://img.shields.io/static/v1?label=LinkedIn&message=coming%20soon&color=555555&style=for-the-badge" alt="LinkedIn coming soon" />
 </p>
 
 ---
