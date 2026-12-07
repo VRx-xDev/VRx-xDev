@@ -42,7 +42,7 @@ Also: a bit of Lua for games, and Git for all my private projects.
 AI-powered workout and nutrition planner, built at Segment Studio. It generates plans for hypertrophy, fat loss or strength, and a rule-based safety fallback keeps the AI from handing out extreme or unsafe routines. Comes with a user dashboard (progress, saved plans), auth, and a responsive dark-mode UI.
 
 ### AI study assistant
-Built with a friend on top of the Gemini API.
+Built with a friend on top of the Gemini API. *Repo coming soon.*
 
 ### Coming up
 - **Python library on PyPI** *(planned)* — my first published package.
