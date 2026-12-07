@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Vitor 👋</h1>
 
 <p align="center">
-  Competitive, ambitious, and into computers since I was a kid.<br/>
+  Competitive, and into computers since I was a kid.<br/>
   <b>Python · Node.js · C++</b> — growing toward data and AI.<br/>
   📍 São José dos Campos, SP, Brazil
 </p>
@@ -12,9 +12,10 @@
 
 <p align="center">
   <a href="https://www.instagram.com/vitor_.rl056">
-    <img src="https://img.shields.io/static/v1?label=Instagram&message=@vitor_.rl056&color=E4405F&style=for-the-badge" alt="Instagram" />
+    <img src="https://api.iconify.design/coolicons/instagram.svg?color=%23d12c71&width=32&height=32" alt="Instagram" />
   </a>
-  <img src="https://img.shields.io/static/v1?label=LinkedIn&message=coming%20soon&color=555555&style=for-the-badge" alt="LinkedIn coming soon" />
+  &nbsp;
+  <a href="https://www.instagram.com/vitor_.rl056"><b>@vitor_.rl056</b></a>
 </p>
 
 ---
@@ -42,7 +43,6 @@ AI-powered workout and nutrition planner, built at Segment Studio. It generates 
 
 ### AI study assistant
 Built with a friend on top of the Gemini API.
-<!-- add repo link here -->
 
 ### Coming up
 - **Python library on PyPI** *(planned)* — my first published package.
